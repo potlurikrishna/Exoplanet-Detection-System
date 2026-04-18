@@ -1,0 +1,38 @@
+﻿RELATION BETWEEN BOTH DATASETS
+Kepler	TESS
+Labeled data	Unlabeled data
+Has final decision	No final decision
+Used for training	Used for prediction
+🧠 FINAL UNDERSTANDING (VERY IMPORTANT)
+
+👉 You are solving:
+
+🚀 Exoplanet Detection Problem
+
+Pipeline:
+
+Train model on Kepler dataset
+Learn patterns of:
+real planets
+false positives
+Apply on TESS dataset
+Predict new planets
+💬 Next step (your call)
+
+Now that you understand columns, I can help you:
+
+🔹 Option 1:
+
+Feature selection (what actually matters)
+
+🔹 Option 2:
+
+Data cleaning + preprocessing
+
+🔹 Option 3:
+
+Build ML model (step-by-step)
+
+🔹 Option 4:
+
+Explain how to present this in interview (very powerful)
